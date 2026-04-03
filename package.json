@@ -1,0 +1,33 @@
+{
+  "name": "shadower",
+  "version": "1.0.0",
+  "main": "index.js",
+  "types": "./index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Blgun",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "@types/eventemitter3": "^1.2.0",
+    "@types/react": "^19.2.14",
+    "eslint": "^9.39.4",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jest-dom": "^5.5.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-testing-library": "^7.16.2",
+    "eventemitter3": "^5.0.4",
+    "jest": "^30.3.0",
+    "jest-leak-detector": "^30.3.0",
+    "prettier": "^3.8.1",
+    "react": "^19.2.4",
+    "typescript": "^6.0.2",
+    "typescript-eslint": "^8.58.0",
+    "vite": "^8.0.3",
+    "vitest": "^4.1.2"
+  }
+}
